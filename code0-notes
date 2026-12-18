@@ -13,3 +13,5 @@ What I checked myself: ran the server and confirmed the live Atlas connection, a
 Outcome: server connects to MongoDB, pushed to GitHub
 ## 3  
 Code0 built the model, controller, routes and middleware, and its security review flagged the 72-byte bcrypt limit (it added validation) and the missing rate limiting (not added). Code0 couldn't install packages, so you ran npm install yourself. You tested register, login and the duplicate-email error. Then commit with git add ., git commit -m "Add note 3" and git push.
+## 4
+Code0 built the ticket model, controller and routes, but skipped live tests. You tested create, list, the admin status update, an invalid ID and an empty-title case yourself. Then commit it with git add ., git commit -m "Add note 4" and git push.
