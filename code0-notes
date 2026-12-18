@@ -6,8 +6,10 @@
 - **What I checked myself:** Ran node index.js and opened the health URL. Checked git status so .env and node_modules were not committed.
 - **Outcome:** Working server, pushed to GitHub.
 
-## 2. (next task)
+## 2. 
 Task: MongoDB connection and error handling
 What Code0 did: planned and edited server/index.js, then syntax-checked it
 What I checked myself: ran the server and confirmed the live Atlas connection, and fixed a DNS/SRV problem by switching to the standard connection string
 Outcome: server connects to MongoDB, pushed to GitHub
+## 3  
+Code0 built the model, controller, routes and middleware, and its security review flagged the 72-byte bcrypt limit (it added validation) and the missing rate limiting (not added). Code0 couldn't install packages, so you ran npm install yourself. You tested register, login and the duplicate-email error. Then commit with git add ., git commit -m "Add note 3" and git push.
