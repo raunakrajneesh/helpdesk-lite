@@ -7,7 +7,7 @@
 - **Outcome:** Working server, pushed to GitHub.
 
 ## 2. (next task)
-- **Prompt:**
-- **What Code0 did:**
-- **What I checked myself:**
-- **Outcome:**
+Task: MongoDB connection and error handling
+What Code0 did: planned and edited server/index.js, then syntax-checked it
+What I checked myself: ran the server and confirmed the live Atlas connection, and fixed a DNS/SRV problem by switching to the standard connection string
+Outcome: server connects to MongoDB, pushed to GitHub
