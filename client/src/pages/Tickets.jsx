@@ -28,7 +28,7 @@ export default function Tickets() {
 
   useEffect(() => {
     let active = true
-    getTickets(token, statusFilter)
+    getTickets(token)
       .then((result) => {
         if (!active) return
         setTickets(result)
@@ -46,7 +46,11 @@ export default function Tickets() {
         if (active) setLoading(false)
       })
     return () => { active = false }
-  }, [token, statusFilter, refreshKey, logout])
+  }, [token, refreshKey, logout])
+
+  const visibleTickets = statusFilter
+    ? tickets.filter((ticket) => ticket.status === statusFilter)
+    : tickets
 
   function retryLoading() {
     setError('')
@@ -57,7 +61,6 @@ export default function Tickets() {
   function changeStatusFilter(event) {
     setStatusFilter(event.target.value)
     setError('')
-    setLoading(true)
   }
 
   async function handleStatusChange(ticket, status) {
@@ -119,7 +122,7 @@ export default function Tickets() {
           {notice && <div className="alert alert-success panel-alert" role="status">{notice}</div>}
           {loading ? (
             <div className="state-box"><span className="spinner" /> Loading tickets…</div>
-          ) : !error && tickets.length === 0 ? (
+          ) : !error && visibleTickets.length === 0 ? (
             <div className="state-box empty-state">
               <span className="empty-icon">▤</span>
               <strong>No tickets to show</strong>
@@ -128,7 +131,7 @@ export default function Tickets() {
             </div>
           ) : (
             <div className="ticket-list">
-              {tickets.map((ticket) => (
+              {visibleTickets.map((ticket) => (
                 <article className="ticket-card" key={ticket._id}>
                   <div className="ticket-main">
                     <div className="ticket-title-row">
