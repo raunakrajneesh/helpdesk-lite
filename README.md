@@ -81,3 +81,9 @@ helpdesk-lite/
 ├── CODE0_NOTES.md
 ├── .gitignore
 └── README.md
+
+![Screenshot 1](screenshots/Screenshot%202026-12-19%20094000.png)
+![Screenshot 2](screenshots/Screenshot%202026-12-19%20094028.png)
+![Screenshot 3](screenshots/Screenshot%202026-12-19%20102031.png)
+![Screenshot 4](screenshots/Screenshot%202026-12-19%20102036.png)
+![Screenshot 5](screenshots/Screenshot%202026-12-19%20102041.png)
